@@ -3,7 +3,7 @@ A randomized tool to select a question for meetings over which you can get to kn
 
 ## Website
 
-The site is published at [grauwstra.github.io/FunTeamQuestions](https://grauwstra.github.io/FunTeamQuestions/). It lets you choose a question theme, draw a random question, and copy it to share with your team.
+Once GitHub Pages is enabled, the site will be available at [grauwstra.github.io/FunTeamQuestions](https://grauwstra.github.io/FunTeamQuestions/). It lets you choose a question theme, draw a random question, and copy it to share with your team. Enable Pages in the repository’s **Settings → Pages** by selecting **GitHub Actions** as the build and deployment source.
 
 To preview it locally, run `python3 -m http.server 8000` from the repository root and visit <http://localhost:8000>.
 
