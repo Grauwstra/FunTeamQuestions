@@ -56,6 +56,10 @@ select {
   --shadow-rgb: 41 39 107;
 }
 
+.theme-svb .site-header {
+  flex-direction: row-reverse;
+}
+
 .site-header {
   display: flex;
   align-items: center;
@@ -113,7 +117,7 @@ select {
 }
 
 .theme-svb .brand img {
-  width: 92px;
+  width: 23px;
   border-radius: 8px;
 }
 
@@ -355,7 +359,7 @@ a:focus-visible {
   }
 
   .theme-svb .brand img {
-    width: 72px;
+    width: 18px;
   }
 
   .site-switch {
