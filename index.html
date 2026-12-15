@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0f2a43">
+    <meta name="description" content="A simple way to start a meeting with a fun, thoughtful question.">
+    <title>Icebreakers — one question to start your meeting</title>
+    <link rel="icon" href="assets/images/icebreakers-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Icebreakers home">
+        <img src="assets/images/icebreakers-logo.svg" alt="Icebreakers">
+      </a>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">Make room for a good conversation</p>
+          <h1 id="page-title">One question can change the whole meeting.</h1>
+          <p class="intro-description">Pick a question, share it with your team, and get to know each other a little better.</p>
+        </div>
+        <img
+          class="banner"
+          src="assets/images/icebreakers-banner.svg"
+          alt="Icebreakers: one question to start every meeting, with sample questions in chat bubbles."
+          width="1500"
+          height="500"
+        >
+      </section>
+
+      <section class="picker" aria-labelledby="picker-title">
+        <div class="picker-heading">
+          <div>
+            <p class="eyebrow">Your next conversation starter</p>
+            <h2 id="picker-title">Pick an icebreaker</h2>
+          </div>
+          <label class="category-control" for="category-select">
+            <span>Question theme</span>
+            <select id="category-select" disabled>
+              <option>Loading themes…</option>
+            </select>
+          </label>
+        </div>
+
+        <article class="question-card" aria-live="polite" aria-atomic="true">
+          <span id="question-category" class="question-category">Getting ready…</span>
+          <p id="question-text" class="question-text">Loading your questions…</p>
+          <p id="question-error" class="error-message" role="alert" hidden></p>
+          <div class="question-actions">
+            <button id="next-question" class="button button-primary" type="button" disabled>
+              <span aria-hidden="true">↻</span>
+              Another question
+            </button>
+            <button id="copy-question" class="button button-secondary" type="button" disabled>
+              Copy question
+            </button>
+          </div>
+          <p id="status-message" class="status-message" role="status"></p>
+        </article>
+        <p id="question-count" class="question-count"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Good conversations start with a little curiosity.</p>
+      <a href="https://github.com/Grauwstra/FunTeamQuestions">View this project on GitHub</a>
+    </footer>
+  </body>
+</html>
