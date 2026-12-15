@@ -1,0 +1,1289 @@
+{
+  "title": "Meeting icebreaker questions",
+  "language": "en",
+  "count": 250,
+  "categories": [
+    {
+      "id": "light",
+      "label": "Light & fun",
+      "count": 50
+    },
+    {
+      "id": "get-to-know",
+      "label": "Getting to know you",
+      "count": 60
+    },
+    {
+      "id": "work",
+      "label": "Work & collaboration",
+      "count": 50
+    },
+    {
+      "id": "check-in",
+      "label": "Quick check-in",
+      "count": 25
+    },
+    {
+      "id": "hypothetical",
+      "label": "Creative & hypothetical",
+      "count": 40
+    },
+    {
+      "id": "reflection",
+      "label": "Values & reflection",
+      "count": 25
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "category": "light",
+      "text": "What was the best thing you ate this week?"
+    },
+    {
+      "id": 2,
+      "category": "light",
+      "text": "What's a small thing that made you smile recently?"
+    },
+    {
+      "id": 3,
+      "category": "light",
+      "text": "Which app on your phone could you not live without?"
+    },
+    {
+      "id": 4,
+      "category": "light",
+      "text": "Coffee, tea, or something else, and how do you take it?"
+    },
+    {
+      "id": 5,
+      "category": "light",
+      "text": "What song is stuck in your head right now?"
+    },
+    {
+      "id": 6,
+      "category": "light",
+      "text": "What's your go-to comfort food?"
+    },
+    {
+      "id": 7,
+      "category": "light",
+      "text": "Which season do you like best, and why?"
+    },
+    {
+      "id": 8,
+      "category": "light",
+      "text": "What's the last show or series you binge-watched?"
+    },
+    {
+      "id": 9,
+      "category": "light",
+      "text": "Do you prefer mornings or evenings?"
+    },
+    {
+      "id": 10,
+      "category": "light",
+      "text": "What's your favorite way to spend a rainy day?"
+    },
+    {
+      "id": 11,
+      "category": "light",
+      "text": "What's the best meal you've ever had?"
+    },
+    {
+      "id": 12,
+      "category": "light",
+      "text": "Sweet or savory snacks?"
+    },
+    {
+      "id": 13,
+      "category": "light",
+      "text": "What's your favorite emoji at the moment?"
+    },
+    {
+      "id": 14,
+      "category": "light",
+      "text": "Which fictional character would you most like to have lunch with?"
+    },
+    {
+      "id": 15,
+      "category": "light",
+      "text": "What's the best gift you've ever received?"
+    },
+    {
+      "id": 16,
+      "category": "light",
+      "text": "What's your favorite board game or card game?"
+    },
+    {
+      "id": 17,
+      "category": "light",
+      "text": "What's your favorite smell?"
+    },
+    {
+      "id": 18,
+      "category": "light",
+      "text": "If your week had a theme song, what would it be?"
+    },
+    {
+      "id": 19,
+      "category": "light",
+      "text": "What's the most useful thing you bought recently?"
+    },
+    {
+      "id": 20,
+      "category": "light",
+      "text": "Cats, dogs, or something else entirely?"
+    },
+    {
+      "id": 21,
+      "category": "light",
+      "text": "What's your favorite holiday or celebration of the year?"
+    },
+    {
+      "id": 22,
+      "category": "light",
+      "text": "What's the last thing that made you laugh out loud?"
+    },
+    {
+      "id": 23,
+      "category": "light",
+      "text": "Which household chore do you secretly enjoy?"
+    },
+    {
+      "id": 24,
+      "category": "light",
+      "text": "What's your favorite thing to cook?"
+    },
+    {
+      "id": 25,
+      "category": "light",
+      "text": "Beach, mountains, or city?"
+    },
+    {
+      "id": 26,
+      "category": "light",
+      "text": "What's the best podcast you've listened to lately?"
+    },
+    {
+      "id": 27,
+      "category": "light",
+      "text": "What was the last book you enjoyed?"
+    },
+    {
+      "id": 28,
+      "category": "light",
+      "text": "What's your favorite time of day?"
+    },
+    {
+      "id": 29,
+      "category": "light",
+      "text": "What's your pizza order?"
+    },
+    {
+      "id": 30,
+      "category": "light",
+      "text": "What's a food you could eat every day?"
+    },
+    {
+      "id": 31,
+      "category": "light",
+      "text": "What's your favorite local spot to grab lunch?"
+    },
+    {
+      "id": 32,
+      "category": "light",
+      "text": "What's your ideal weather?"
+    },
+    {
+      "id": 33,
+      "category": "light",
+      "text": "What's your favorite type of music to work to?"
+    },
+    {
+      "id": 34,
+      "category": "light",
+      "text": "What's a movie you can watch over and over?"
+    },
+    {
+      "id": 35,
+      "category": "light",
+      "text": "What's your favorite thing about the current season?"
+    },
+    {
+      "id": 36,
+      "category": "light",
+      "text": "Do you prefer reading a book or listening to an audiobook?"
+    },
+    {
+      "id": 37,
+      "category": "light",
+      "text": "What's the weirdest food combination you actually like?"
+    },
+    {
+      "id": 38,
+      "category": "light",
+      "text": "What's your favorite ice cream flavor?"
+    },
+    {
+      "id": 39,
+      "category": "light",
+      "text": "What's one thing on your bucket list?"
+    },
+    {
+      "id": 40,
+      "category": "light",
+      "text": "What's your favorite way to relax after a long day?"
+    },
+    {
+      "id": 41,
+      "category": "light",
+      "text": "Which game or sport did you love as a kid?"
+    },
+    {
+      "id": 42,
+      "category": "light",
+      "text": "What's your favorite street food?"
+    },
+    {
+      "id": 43,
+      "category": "light",
+      "text": "What's the best breakfast?"
+    },
+    {
+      "id": 44,
+      "category": "light",
+      "text": "What small luxury would you never give up?"
+    },
+    {
+      "id": 45,
+      "category": "light",
+      "text": "What's your favorite thing to do on a Sunday?"
+    },
+    {
+      "id": 46,
+      "category": "light",
+      "text": "What's the best concert or live event you've been to?"
+    },
+    {
+      "id": 47,
+      "category": "light",
+      "text": "What's a smell that brings back memories?"
+    },
+    {
+      "id": 48,
+      "category": "light",
+      "text": "Sunrise or sunset?"
+    },
+    {
+      "id": 49,
+      "category": "light",
+      "text": "What's a simple pleasure you enjoyed this week?"
+    },
+    {
+      "id": 50,
+      "category": "light",
+      "text": "What's a hobby you could talk about for hours?"
+    },
+    {
+      "id": 51,
+      "category": "get-to-know",
+      "text": "What did you want to be when you were ten?"
+    },
+    {
+      "id": 52,
+      "category": "get-to-know",
+      "text": "What's a skill you have that most colleagues don't know about?"
+    },
+    {
+      "id": 53,
+      "category": "get-to-know",
+      "text": "If you could master any skill overnight, what would it be?"
+    },
+    {
+      "id": 54,
+      "category": "get-to-know",
+      "text": "What's the best piece of advice you've received?"
+    },
+    {
+      "id": 55,
+      "category": "get-to-know",
+      "text": "Which place would you recommend everyone visit once?"
+    },
+    {
+      "id": 56,
+      "category": "get-to-know",
+      "text": "Where did you grow up, and what do you remember most about it?"
+    },
+    {
+      "id": 57,
+      "category": "get-to-know",
+      "text": "What's your earliest childhood memory?"
+    },
+    {
+      "id": 58,
+      "category": "get-to-know",
+      "text": "What's something you've always wanted to learn?"
+    },
+    {
+      "id": 59,
+      "category": "get-to-know",
+      "text": "Who has been an important influence in your life?"
+    },
+    {
+      "id": 60,
+      "category": "get-to-know",
+      "text": "What's a family tradition you love?"
+    },
+    {
+      "id": 61,
+      "category": "get-to-know",
+      "text": "Which languages do you speak, or would you like to learn?"
+    },
+    {
+      "id": 62,
+      "category": "get-to-know",
+      "text": "What's the furthest you've traveled from home?"
+    },
+    {
+      "id": 63,
+      "category": "get-to-know",
+      "text": "What's the most memorable trip you've taken?"
+    },
+    {
+      "id": 64,
+      "category": "get-to-know",
+      "text": "What's a hobby you've picked up in the last year?"
+    },
+    {
+      "id": 65,
+      "category": "get-to-know",
+      "text": "What did you do on your last day off?"
+    },
+    {
+      "id": 66,
+      "category": "get-to-know",
+      "text": "What's your favorite childhood memory?"
+    },
+    {
+      "id": 67,
+      "category": "get-to-know",
+      "text": "What's a place you'd love to live for a year?"
+    },
+    {
+      "id": 68,
+      "category": "get-to-know",
+      "text": "What do you do to recharge?"
+    },
+    {
+      "id": 69,
+      "category": "get-to-know",
+      "text": "What was your favorite subject at school?"
+    },
+    {
+      "id": 70,
+      "category": "get-to-know",
+      "text": "What's something you're proud of that isn't related to work?"
+    },
+    {
+      "id": 71,
+      "category": "get-to-know",
+      "text": "Who do you admire, and why?"
+    },
+    {
+      "id": 72,
+      "category": "get-to-know",
+      "text": "What's one thing most people get wrong about you?"
+    },
+    {
+      "id": 73,
+      "category": "get-to-know",
+      "text": "What's a talent you wish you had?"
+    },
+    {
+      "id": 74,
+      "category": "get-to-know",
+      "text": "What's the most adventurous thing you've done?"
+    },
+    {
+      "id": 75,
+      "category": "get-to-know",
+      "text": "What's something you're curious about right now?"
+    },
+    {
+      "id": 76,
+      "category": "get-to-know",
+      "text": "What's your favorite family recipe?"
+    },
+    {
+      "id": 77,
+      "category": "get-to-know",
+      "text": "If you could have dinner with anyone from history, who would it be?"
+    },
+    {
+      "id": 78,
+      "category": "get-to-know",
+      "text": "What's the best compliment you've received?"
+    },
+    {
+      "id": 79,
+      "category": "get-to-know",
+      "text": "What's something that always cheers you up?"
+    },
+    {
+      "id": 80,
+      "category": "get-to-know",
+      "text": "What's one thing you do differently from most people?"
+    },
+    {
+      "id": 81,
+      "category": "get-to-know",
+      "text": "What does a perfect weekend look like for you?"
+    },
+    {
+      "id": 82,
+      "category": "get-to-know",
+      "text": "What's your favorite thing about where you live?"
+    },
+    {
+      "id": 83,
+      "category": "get-to-know",
+      "text": "What was the first concert you went to?"
+    },
+    {
+      "id": 84,
+      "category": "get-to-know",
+      "text": "What was the first thing you bought with your own money?"
+    },
+    {
+      "id": 85,
+      "category": "get-to-know",
+      "text": "What's a movie or book that changed how you think?"
+    },
+    {
+      "id": 86,
+      "category": "get-to-know",
+      "text": "What was your favorite toy or game growing up?"
+    },
+    {
+      "id": 87,
+      "category": "get-to-know",
+      "text": "What's a small habit that improved your life?"
+    },
+    {
+      "id": 88,
+      "category": "get-to-know",
+      "text": "What's a fear you've overcome?"
+    },
+    {
+      "id": 89,
+      "category": "get-to-know",
+      "text": "What's something you've taught yourself?"
+    },
+    {
+      "id": 90,
+      "category": "get-to-know",
+      "text": "Who in your life makes you laugh the most?"
+    },
+    {
+      "id": 91,
+      "category": "get-to-know",
+      "text": "What's the most interesting place you've ever visited?"
+    },
+    {
+      "id": 92,
+      "category": "get-to-know",
+      "text": "What's a goal you're working toward outside of work?"
+    },
+    {
+      "id": 93,
+      "category": "get-to-know",
+      "text": "Have you ever had a nickname, and where did it come from?"
+    },
+    {
+      "id": 94,
+      "category": "get-to-know",
+      "text": "What sport or activity do you wish you were better at?"
+    },
+    {
+      "id": 95,
+      "category": "get-to-know",
+      "text": "What's the best decision you've made in the last five years?"
+    },
+    {
+      "id": 96,
+      "category": "get-to-know",
+      "text": "What cause or topic do you care about deeply?"
+    },
+    {
+      "id": 97,
+      "category": "get-to-know",
+      "text": "What's your favorite way to meet new people?"
+    },
+    {
+      "id": 98,
+      "category": "get-to-know",
+      "text": "What's one thing you can't leave the house without?"
+    },
+    {
+      "id": 99,
+      "category": "get-to-know",
+      "text": "Which decade would you most like to have lived in?"
+    },
+    {
+      "id": 100,
+      "category": "get-to-know",
+      "text": "What's the most unusual job you've ever had or considered?"
+    },
+    {
+      "id": 101,
+      "category": "get-to-know",
+      "text": "What's your favorite thing about your hometown or culture?"
+    },
+    {
+      "id": 102,
+      "category": "get-to-know",
+      "text": "What's a book you'd recommend to everyone?"
+    },
+    {
+      "id": 103,
+      "category": "get-to-know",
+      "text": "What's something you'd like to try for the first time next year?"
+    },
+    {
+      "id": 104,
+      "category": "get-to-know",
+      "text": "Are you an early bird or a night owl?"
+    },
+    {
+      "id": 105,
+      "category": "get-to-know",
+      "text": "What kind of music did you listen to as a teenager?"
+    },
+    {
+      "id": 106,
+      "category": "get-to-know",
+      "text": "What's a random fact you know that others might not?"
+    },
+    {
+      "id": 107,
+      "category": "get-to-know",
+      "text": "What's the best part of your daily routine?"
+    },
+    {
+      "id": 108,
+      "category": "get-to-know",
+      "text": "If you could live anywhere in the world, where would it be?"
+    },
+    {
+      "id": 109,
+      "category": "get-to-know",
+      "text": "What's something you're grateful for today?"
+    },
+    {
+      "id": 110,
+      "category": "get-to-know",
+      "text": "What was the best class or lesson you ever took?"
+    },
+    {
+      "id": 111,
+      "category": "work",
+      "text": "What's a tool or habit that makes your workday easier?"
+    },
+    {
+      "id": 112,
+      "category": "work",
+      "text": "What was your first job, and what did it teach you?"
+    },
+    {
+      "id": 113,
+      "category": "work",
+      "text": "What kind of work gives you the most energy?"
+    },
+    {
+      "id": 114,
+      "category": "work",
+      "text": "What's one thing you're looking forward to this week?"
+    },
+    {
+      "id": 115,
+      "category": "work",
+      "text": "What's the best team you've ever been part of, and why?"
+    },
+    {
+      "id": 116,
+      "category": "work",
+      "text": "What's one thing you've learned recently at work?"
+    },
+    {
+      "id": 117,
+      "category": "work",
+      "text": "What's a project you're proud of?"
+    },
+    {
+      "id": 118,
+      "category": "work",
+      "text": "How do you like to receive feedback?"
+    },
+    {
+      "id": 119,
+      "category": "work",
+      "text": "What helps you focus when things get busy?"
+    },
+    {
+      "id": 120,
+      "category": "work",
+      "text": "What's your favorite way to collaborate with others?"
+    },
+    {
+      "id": 121,
+      "category": "work",
+      "text": "What's one process you'd love to simplify?"
+    },
+    {
+      "id": 122,
+      "category": "work",
+      "text": "What was the best working day you can remember?"
+    },
+    {
+      "id": 123,
+      "category": "work",
+      "text": "How has a colleague helped you in the past?"
+    },
+    {
+      "id": 124,
+      "category": "work",
+      "text": "What's something you'd like to learn from someone on this team?"
+    },
+    {
+      "id": 125,
+      "category": "work",
+      "text": "What does a good meeting look like to you?"
+    },
+    {
+      "id": 126,
+      "category": "work",
+      "text": "How do you prefer to start your workday?"
+    },
+    {
+      "id": 127,
+      "category": "work",
+      "text": "What's one thing that would make our team even better?"
+    },
+    {
+      "id": 128,
+      "category": "work",
+      "text": "What's a mistake that taught you something valuable?"
+    },
+    {
+      "id": 129,
+      "category": "work",
+      "text": "What type of recognition do you value the most?"
+    },
+    {
+      "id": 130,
+      "category": "work",
+      "text": "What's your favorite part of your current role?"
+    },
+    {
+      "id": 131,
+      "category": "work",
+      "text": "What's a work achievement you don't talk about enough?"
+    },
+    {
+      "id": 132,
+      "category": "work",
+      "text": "What's your favorite shortcut or productivity trick?"
+    },
+    {
+      "id": 133,
+      "category": "work",
+      "text": "How do you handle a really busy day?"
+    },
+    {
+      "id": 134,
+      "category": "work",
+      "text": "What do you wish more people knew about your role?"
+    },
+    {
+      "id": 135,
+      "category": "work",
+      "text": "What's the best advice you've received about work?"
+    },
+    {
+      "id": 136,
+      "category": "work",
+      "text": "What's one skill you'd like to develop this year?"
+    },
+    {
+      "id": 137,
+      "category": "work",
+      "text": "When do you do your best thinking?"
+    },
+    {
+      "id": 138,
+      "category": "work",
+      "text": "What's a question you wish people asked you more often?"
+    },
+    {
+      "id": 139,
+      "category": "work",
+      "text": "What's the best thing about working in a team?"
+    },
+    {
+      "id": 140,
+      "category": "work",
+      "text": "What's your preferred way to communicate: chat, call, or in person?"
+    },
+    {
+      "id": 141,
+      "category": "work",
+      "text": "What's a small win from this week you'd like to share?"
+    },
+    {
+      "id": 142,
+      "category": "work",
+      "text": "What job did you dream of having as a student?"
+    },
+    {
+      "id": 143,
+      "category": "work",
+      "text": "What's one thing you'd change about how meetings usually work?"
+    },
+    {
+      "id": 144,
+      "category": "work",
+      "text": "Which colleague skill do you admire most?"
+    },
+    {
+      "id": 145,
+      "category": "work",
+      "text": "What would you do with one extra hour at work each day?"
+    },
+    {
+      "id": 146,
+      "category": "work",
+      "text": "What's a recent challenge you handled well?"
+    },
+    {
+      "id": 147,
+      "category": "work",
+      "text": "What's the most useful training you've ever attended?"
+    },
+    {
+      "id": 148,
+      "category": "work",
+      "text": "What does a good handover look like to you?"
+    },
+    {
+      "id": 149,
+      "category": "work",
+      "text": "What's something at work that makes you laugh?"
+    },
+    {
+      "id": 150,
+      "category": "work",
+      "text": "What kind of problems do you enjoy solving the most?"
+    },
+    {
+      "id": 151,
+      "category": "work",
+      "text": "How do you like to celebrate team successes?"
+    },
+    {
+      "id": 152,
+      "category": "work",
+      "text": "What does work-life balance mean to you?"
+    },
+    {
+      "id": 153,
+      "category": "work",
+      "text": "What's something you're currently experimenting with in your work?"
+    },
+    {
+      "id": 154,
+      "category": "work",
+      "text": "If you could swap roles with someone on the team for a day, who and why?"
+    },
+    {
+      "id": 155,
+      "category": "work",
+      "text": "What gets you going on a Monday morning?"
+    },
+    {
+      "id": 156,
+      "category": "work",
+      "text": "What do you hope to get out of this meeting?"
+    },
+    {
+      "id": 157,
+      "category": "work",
+      "text": "What's a work habit you're trying to build?"
+    },
+    {
+      "id": 158,
+      "category": "work",
+      "text": "What's something you'd like to stop doing at work?"
+    },
+    {
+      "id": 159,
+      "category": "work",
+      "text": "Who has been a great mentor to you?"
+    },
+    {
+      "id": 160,
+      "category": "work",
+      "text": "What's the best way to make new colleagues feel welcome?"
+    },
+    {
+      "id": 161,
+      "category": "check-in",
+      "text": "On a scale of 1 to 5, how's your energy today?"
+    },
+    {
+      "id": 162,
+      "category": "check-in",
+      "text": "Describe your week so far in one word."
+    },
+    {
+      "id": 163,
+      "category": "check-in",
+      "text": "What's one thing on your mind right now?"
+    },
+    {
+      "id": 164,
+      "category": "check-in",
+      "text": "How are you arriving in this meeting today?"
+    },
+    {
+      "id": 165,
+      "category": "check-in",
+      "text": "What's the weather like inside your head today?"
+    },
+    {
+      "id": 166,
+      "category": "check-in",
+      "text": "What's one thing that went well yesterday?"
+    },
+    {
+      "id": 167,
+      "category": "check-in",
+      "text": "What would make today a good day?"
+    },
+    {
+      "id": 168,
+      "category": "check-in",
+      "text": "Which emoji describes your mood right now?"
+    },
+    {
+      "id": 169,
+      "category": "check-in",
+      "text": "What's one word for how you feel about the week ahead?"
+    },
+    {
+      "id": 170,
+      "category": "check-in",
+      "text": "What's one thing you're curious about today?"
+    },
+    {
+      "id": 171,
+      "category": "check-in",
+      "text": "If your mood were a color, which would it be?"
+    },
+    {
+      "id": 172,
+      "category": "check-in",
+      "text": "What's the highlight of your day so far?"
+    },
+    {
+      "id": 173,
+      "category": "check-in",
+      "text": "What's one thing you need from this meeting?"
+    },
+    {
+      "id": 174,
+      "category": "check-in",
+      "text": "How busy is your week, on a scale of 1 to 5?"
+    },
+    {
+      "id": 175,
+      "category": "check-in",
+      "text": "What's one thing you'd like to leave behind before we start?"
+    },
+    {
+      "id": 176,
+      "category": "check-in",
+      "text": "What's one thing you're looking forward to after work today?"
+    },
+    {
+      "id": 177,
+      "category": "check-in",
+      "text": "What's something small you're grateful for this morning?"
+    },
+    {
+      "id": 178,
+      "category": "check-in",
+      "text": "Which animal matches your energy today?"
+    },
+    {
+      "id": 179,
+      "category": "check-in",
+      "text": "What's your focus for today in one sentence?"
+    },
+    {
+      "id": 180,
+      "category": "check-in",
+      "text": "What's one thing you did this morning just for yourself?"
+    },
+    {
+      "id": 181,
+      "category": "check-in",
+      "text": "What was the best moment of your weekend?"
+    },
+    {
+      "id": 182,
+      "category": "check-in",
+      "text": "What's one thing you're hoping to finish today?"
+    },
+    {
+      "id": 183,
+      "category": "check-in",
+      "text": "What's your battery level right now, from 0 to 100%?"
+    },
+    {
+      "id": 184,
+      "category": "check-in",
+      "text": "How would you describe your week as a weather forecast?"
+    },
+    {
+      "id": 185,
+      "category": "check-in",
+      "text": "What's one thing that gave you energy lately?"
+    },
+    {
+      "id": 186,
+      "category": "hypothetical",
+      "text": "If you could have any superpower for a day, what would it be?"
+    },
+    {
+      "id": 187,
+      "category": "hypothetical",
+      "text": "If you could instantly speak any language, which one?"
+    },
+    {
+      "id": 188,
+      "category": "hypothetical",
+      "text": "If you could time travel, would you visit the past or the future?"
+    },
+    {
+      "id": 189,
+      "category": "hypothetical",
+      "text": "If you could teleport anywhere right now, where would you go?"
+    },
+    {
+      "id": 190,
+      "category": "hypothetical",
+      "text": "If you won the lottery tomorrow, what's the first thing you'd do?"
+    },
+    {
+      "id": 191,
+      "category": "hypothetical",
+      "text": "If you could be an expert in any field, which would you pick?"
+    },
+    {
+      "id": 192,
+      "category": "hypothetical",
+      "text": "If you could talk to your younger self, what would you say?"
+    },
+    {
+      "id": 193,
+      "category": "hypothetical",
+      "text": "If you had to eat one cuisine forever, which would it be?"
+    },
+    {
+      "id": 194,
+      "category": "hypothetical",
+      "text": "If you could add one holiday to the calendar, what would it celebrate?"
+    },
+    {
+      "id": 195,
+      "category": "hypothetical",
+      "text": "If you could swap lives with anyone for a day, who would it be?"
+    },
+    {
+      "id": 196,
+      "category": "hypothetical",
+      "text": "If you could invent a gadget, what would it do?"
+    },
+    {
+      "id": 197,
+      "category": "hypothetical",
+      "text": "If you could live in any fictional world, which one?"
+    },
+    {
+      "id": 198,
+      "category": "hypothetical",
+      "text": "If you could meet any author, who would it be?"
+    },
+    {
+      "id": 199,
+      "category": "hypothetical",
+      "text": "If you could redesign our office, what would you add?"
+    },
+    {
+      "id": 200,
+      "category": "hypothetical",
+      "text": "If you could pause time for an hour, what would you do?"
+    },
+    {
+      "id": 201,
+      "category": "hypothetical",
+      "text": "If you were a character in a movie, what genre would it be?"
+    },
+    {
+      "id": 202,
+      "category": "hypothetical",
+      "text": "If you could have any animal as a pet, which one?"
+    },
+    {
+      "id": 203,
+      "category": "hypothetical",
+      "text": "If you could instantly become an expert musician, which instrument would you play?"
+    },
+    {
+      "id": 204,
+      "category": "hypothetical",
+      "text": "If you could travel with any three people, who would come along?"
+    },
+    {
+      "id": 205,
+      "category": "hypothetical",
+      "text": "If you opened a café, what would you call it?"
+    },
+    {
+      "id": 206,
+      "category": "hypothetical",
+      "text": "If you could rename yourself for a day, what name would you choose?"
+    },
+    {
+      "id": 207,
+      "category": "hypothetical",
+      "text": "If you could ask a wise stranger one question, what would it be?"
+    },
+    {
+      "id": 208,
+      "category": "hypothetical",
+      "text": "If you could eliminate one everyday task, what would you drop?"
+    },
+    {
+      "id": 209,
+      "category": "hypothetical",
+      "text": "If you could be famous for something, what would it be?"
+    },
+    {
+      "id": 210,
+      "category": "hypothetical",
+      "text": "If we had a team theme day, what would we do?"
+    },
+    {
+      "id": 211,
+      "category": "hypothetical",
+      "text": "If you could have dinner with any three people, living or not, who would they be?"
+    },
+    {
+      "id": 212,
+      "category": "hypothetical",
+      "text": "If you could design a new sport, what would it look like?"
+    },
+    {
+      "id": 213,
+      "category": "hypothetical",
+      "text": "If you could live on any other planet, which one?"
+    },
+    {
+      "id": 214,
+      "category": "hypothetical",
+      "text": "If you could be any fictional character for a week, who would you be?"
+    },
+    {
+      "id": 215,
+      "category": "hypothetical",
+      "text": "If you had a talk show, who would be your first guest?"
+    },
+    {
+      "id": 216,
+      "category": "hypothetical",
+      "text": "If you could make one rule for the whole world, what would it be?"
+    },
+    {
+      "id": 217,
+      "category": "hypothetical",
+      "text": "If you could take a year off to do anything, what would you do?"
+    },
+    {
+      "id": 218,
+      "category": "hypothetical",
+      "text": "If you could have a personal chef, what would you ask them to cook?"
+    },
+    {
+      "id": 219,
+      "category": "hypothetical",
+      "text": "If you could write a book, what would it be about?"
+    },
+    {
+      "id": 220,
+      "category": "hypothetical",
+      "text": "If you could attend any event in history, which would it be?"
+    },
+    {
+      "id": 221,
+      "category": "hypothetical",
+      "text": "If you could learn one thing from each person on this team, what would it be?"
+    },
+    {
+      "id": 222,
+      "category": "hypothetical",
+      "text": "If you could give a talk on any topic, what would it be?"
+    },
+    {
+      "id": 223,
+      "category": "hypothetical",
+      "text": "If you had to teach a class, what would you teach?"
+    },
+    {
+      "id": 224,
+      "category": "hypothetical",
+      "text": "If you could magically fix one small annoyance, what would it be?"
+    },
+    {
+      "id": 225,
+      "category": "hypothetical",
+      "text": "If you could shrink or grow for a day, which would you pick?"
+    },
+    {
+      "id": 226,
+      "category": "reflection",
+      "text": "What does success mean to you?"
+    },
+    {
+      "id": 227,
+      "category": "reflection",
+      "text": "What's one value you try to live by?"
+    },
+    {
+      "id": 228,
+      "category": "reflection",
+      "text": "What's a lesson you learned the hard way?"
+    },
+    {
+      "id": 229,
+      "category": "reflection",
+      "text": "What's something you changed your mind about?"
+    },
+    {
+      "id": 230,
+      "category": "reflection",
+      "text": "What's one thing you'd like to be remembered for?"
+    },
+    {
+      "id": 231,
+      "category": "reflection",
+      "text": "What makes you feel most appreciated?"
+    },
+    {
+      "id": 232,
+      "category": "reflection",
+      "text": "What's the kindest thing someone has done for you?"
+    },
+    {
+      "id": 233,
+      "category": "reflection",
+      "text": "What's a risk you're glad you took?"
+    },
+    {
+      "id": 234,
+      "category": "reflection",
+      "text": "What makes a good day for you?"
+    },
+    {
+      "id": 235,
+      "category": "reflection",
+      "text": "What would you tell your younger self about careers?"
+    },
+    {
+      "id": 236,
+      "category": "reflection",
+      "text": "What are you most curious to learn in the next year?"
+    },
+    {
+      "id": 237,
+      "category": "reflection",
+      "text": "What does a good team culture look like to you?"
+    },
+    {
+      "id": 238,
+      "category": "reflection",
+      "text": "What's something small that makes a big difference?"
+    },
+    {
+      "id": 239,
+      "category": "reflection",
+      "text": "What's a habit you admire in others?"
+    },
+    {
+      "id": 240,
+      "category": "reflection",
+      "text": "What's one thing you want more of in your life?"
+    },
+    {
+      "id": 241,
+      "category": "reflection",
+      "text": "What does trust look like on a team?"
+    },
+    {
+      "id": 242,
+      "category": "reflection",
+      "text": "What's the best way to disagree respectfully?"
+    },
+    {
+      "id": 243,
+      "category": "reflection",
+      "text": "What's a moment this year that you're proud of?"
+    },
+    {
+      "id": 244,
+      "category": "reflection",
+      "text": "What's a quality you value in a colleague?"
+    },
+    {
+      "id": 245,
+      "category": "reflection",
+      "text": "What would you do with a day where nobody expected anything of you?"
+    },
+    {
+      "id": 246,
+      "category": "reflection",
+      "text": "What's something you've been putting off that you'd like to start?"
+    },
+    {
+      "id": 247,
+      "category": "reflection",
+      "text": "What helps you bounce back after a tough day?"
+    },
+    {
+      "id": 248,
+      "category": "reflection",
+      "text": "What's one thing you want to do differently next year?"
+    },
+    {
+      "id": 249,
+      "category": "reflection",
+      "text": "Which accomplishment this year makes you happiest?"
+    },
+    {
+      "id": 250,
+      "category": "reflection",
+      "text": "What are you looking forward to next year?"
+    }
+  ]
+}
