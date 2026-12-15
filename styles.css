@@ -106,10 +106,15 @@ select {
 
 .site-switch img {
   display: block;
-  width: 38px;
-  height: 38px;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
   object-fit: cover;
+}
+
+.theme-svb .site-switch img {
+  width: 38px;
+  height: 38px;
 }
 
 .theme-svb .brand img {
@@ -366,6 +371,11 @@ a:focus-visible {
   }
 
   .site-switch img {
+    width: 9px;
+    height: 9px;
+  }
+
+  .theme-svb .site-switch img {
     width: 34px;
     height: 34px;
   }
